@@ -1,0 +1,99 @@
+.fileUploadContainer {
+  margin-bottom: 1rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.required {
+  color: #ef4444;
+  margin-left: 0.25rem;
+}
+
+.uploadArea {
+  border: 2px dashed #d1d5db;
+  border-radius: 0.375rem;
+  padding: 1.5rem;
+  text-align: center;
+  transition: border-color 150ms, background-color 150ms;
+  cursor: pointer;
+  
+  &.dragActive {
+    border-color: #3b82f6;
+    background-color: #eff6ff;
+  }
+  
+  &.error {
+    border-color: #ef4444;
+  }
+  
+  &:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+  }
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.fileInfo {
+  > * + * {
+    margin-top: 0.5rem;
+  }
+}
+
+.fileName {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.removeButton {
+  font-size: 0.875rem;
+  color: #dc2626;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  
+  &:hover {
+    color: #991b1b;
+  }
+}
+
+.uploadText {
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+.browseButton {
+  color: #2563eb;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.875rem;
+  
+  &:hover {
+    color: #1e40af;
+  }
+}
+
+.fileHint {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.errorMessage {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: #dc2626;
+}
+
